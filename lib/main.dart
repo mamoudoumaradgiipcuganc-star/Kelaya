@@ -1,0 +1,45 @@
+import 'package:flutter/material.dart';
+
+void main(){
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget{
+  const MyApp({super.key});
+
+  @override
+ Widget build(BuildContext context){
+  return MaterialApp(
+    title: 'Kelaya',
+    home: Scaffold(
+      appBar: AppBar(
+        title: const Text('Kelaya'),
+
+      ),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children:[
+            const Icon(
+              Icons.account_balance_wallet,
+              size: 80,
+            ),
+            const SizedBox(height: 16),
+            const Text('Ton solde'),
+            const Text(
+              '15 OOO GNF',
+              style: TextStyle(fontSize: 32,
+              fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 24),
+            ElevatedButton(
+              onPressed: () {},
+              child: const Text('Envoyer')
+            ),
+          ], 
+        ),
+      ),
+    ),
+  );
+ } 
+}
