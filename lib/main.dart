@@ -36,6 +36,11 @@ class MyApp extends StatelessWidget{
               onPressed: () {},
               child: const Text('Envoyer')
             ),
+            const SizedBox(height: 12),
+            ElevatedButton(
+              onPressed: () {},
+              child: const Text('Recevoir')
+              ),
           ], 
         ),
       ),
