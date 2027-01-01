@@ -27,20 +27,20 @@ class MyApp extends StatelessWidget{
             const SizedBox(height: 16),
             const Text('Ton solde'),
             const Text(
-              '15 OOO GNF',
+              '250 OOO pièces',
               style: TextStyle(fontSize: 32,
               fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 24),
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {print("Bouton Envoyer clique");},
               child: const Text('Envoyer')
             ),
             const SizedBox(height: 12),
             ElevatedButton(
               onPressed: () {},
               child: const Text('Recevoir')
-              ),
+            ),
           ], 
         ),
       ),
